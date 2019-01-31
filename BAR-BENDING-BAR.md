@@ -1,0 +1,119 @@
+# BAR BENDING BOT
+1. Designers: Pranav patil, Sai Mahita, Patanjali Chowdary, Soujanya.
+2. Clients: Ashwin sir.
+3. Users: Workers in construction places.
+
+
+|SL.NO|                                OBJECTIVES                              |
+|-----|------------------------------------------------------------------------|
+|1.   |What should be the operating system of the machine?                     |
+|2.   |By how much angle the bar should be bent?                               |
+|3.   |Which type of metal could be bent by using this machine?                |
+|4.   |What should be the bending range of metal?                              |
+|5.   |Into how many shapes the bar should be bent?                            |
+|6.   |At a single time, how many bars should a machine bend?                  |
+|7.   |How long will the machine take to prepare a certain shape of bars?      |
+|8.   |For how long do you want to run the machine continuously?               |
+|9.   |Should the space be provided to store the bars?                         |
+
+
+
+|SL.NO|                                CONSTRAINTS                             |
+|-----|------------------------------------------------------------------------|
+|1.   |What should be the maximum length of the bar to make a certain shape?   |
+|2.   |What should be the maximum diameter of the bar to be bent?              |
+|3.   |Upto what angle the bar should be bent?                                 |
+|4.   |What should be maximum bending speed of the machine?                    |
+|5.   |What should be the maximum cost of the bending machine?                 |
+|6.   |What should be the maximum weight of the machine?                       |
+
+
+
+|SL.NO|                               FUNCTIONS                                |
+|-----|------------------------------------------------------------------------|
+|1.   |Automatic stop if found any electric fault(Light indication).           |
+|2.   |Straightening.                                                          |
+|3.   |Marking.                                                                |
+|4.   |Cutting.                                                                |
+|5.   |Bending of a bar.                                                       |
+|6.   |Buzzer after completion of a specific task.                             |
+
+
+
+Client's objectives:
+
+|SL.NO|                             OBJECTIVES                                 |
+|-----|------------------------------------------------------------------------|
+|1.   |                                                                        |
+|2.   |                                                                        |
+|3.   |                                                                        |
+|4.   |                                                                        |
+
+
+
+PAIR-WISE COMPARISON CHART(PCC):
+
+|Objectives|     1       |  2              |  3               |     4          |        
+|----------|-------------|-----------------|------------------|----------------|
+|   1      |             |                 |                  |                |
+|   2      |             |                 |                  |                |
+|   3      |             |                 |                  |                |
+|   4      |             |                 |                  |                |
+
+
+
+Ranking of objectives:
+
+|SL.NO|    OBJECTIVES    |
+|-----|------------------|
+|1.   |                  |
+|2.   |                  |
+|3.   |                  |
+|4.   |                  |
+
+
+
+PROBLEM DEFINITION VERSION(1.1)
+
+Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time.
+
+
+
+Constrains Identified:
+
+1. Cost should not exceed Rs.3000/-.
+2. Diameter of the bar should not exceed 6 mm.
+3. Length of the bar should not exceed 5 feet.
+4. Weight of the machine should not exceed 7 kg.
+5. Angle to be bent must be less than 120 degrees.
+
+
+
+PROBLEM DEFINITION VERSION(1.2):
+
+Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
+
+
+
+Establish functions:
+
+1. Notification (Buzzer)
+2. Straightening.
+3. Marking.
+4. Cutting.
+5. Bending of a bar.
+
+
+
+PROBLEM DEFINITION VERSION(1.3)
+
+Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
+
+
+          
+
+                             
+
+
+
+
