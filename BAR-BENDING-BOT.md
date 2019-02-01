@@ -48,8 +48,8 @@
 |1.   |    High Production Rate                                                                   |
 |2.   |    Quick Bending                                                                 |
 |3.   |     Multiple Shapes With different Angles                                                               |
-|4.   |                                                                        |
-|5.  |                                                                   |
+|4.   |              POrtable                                                          |
+|5.  |               Multiple Bending in a single bar.                                                    |
 
 
 
