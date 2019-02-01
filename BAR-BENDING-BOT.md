@@ -32,12 +32,12 @@
 
 |SL.NO|                               FUNCTIONS                                |
 |-----|------------------------------------------------------------------------|
-|1.   |Automatic stop if found any electric fault(Light indication).           |
-|2.   |Straightening.                                                          |
-|3.   |Marking.                                                                |
-|4.   |Cutting.                                                                |
-|5.   |Bending of a bar.                                                       |
-|6.   |Buzzer after completion of a specific task.                             |
+|1.   |Automatic stop if found any electric fault(Light indication)          |
+|2.   |Straightening                                                          |
+|3.   |Marking                                                                |
+|4.   |Cutting                                                                |
+|5.   |Bending of a bar                                                       |
+|6.   |Buzzer after completion of a specific task                             |
 
 
 
@@ -91,7 +91,7 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 
 
 
-**PROBLEM DEFINITION VERSION(1.2)**:
+**PROBLEM DEFINITION VERSION(1.2)**::
 
 Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
 
