@@ -49,7 +49,7 @@
 |2.   |    Bending accuracy                                                                     |
 |3.   |     Multi-functional                                                                |
 |4.   |       Stability                                                                 |
-
+|5.  |   Cutting efficiency                                                                 |
 
 
 **PAIR-WISE COMPARISON CHART(PCC):**
