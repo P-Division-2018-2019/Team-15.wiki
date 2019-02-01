@@ -1,7 +1,7 @@
 # BAR BENDING BOT
-1. **Designers**: Pranav patil, Sai Mahita, Patanjali Chowdary, Soujanya.
-2. **Clients**: Ashwin sir.
-3. **Users**: Workers in construction places.
+1. **Designers**:: Pranav patil, Sai Mahita, Patanjali Chowdary, Soujanya.
+2. **Clients**:: Ashwin sir.
+3. **Users**:: Workers in construction places.
 
 
 |SL.NO|                                OBJECTIVES                              |
