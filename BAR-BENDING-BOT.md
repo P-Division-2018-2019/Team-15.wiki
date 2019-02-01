@@ -112,10 +112,14 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 
 
 **FOLLOWING PERTAINING INFORMATION:**
-1} https://youtu.be/u0ZE7ibDaHk
+1} https://youtu.be/u0ZE7ibDaHk 
+
 2} https://youtu.be/0pgcVA6J04U
+
 3} https://youtu.be/5pCaSOiJ-UM
+
 4} https://youtu.be/LvKDUDjeOuY
+
 5}https://www.google.com/url?sa=t&source=web&rct=j&url=%23&ved=2ahUKEwiF1oX7zpfgAhVMVH0KHSLeCtMQwqsBMAx6BAgLEA8&usg=AOvVaw0VTJzWxrN8ZFOD4xbU2nov
 
 
