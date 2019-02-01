@@ -45,10 +45,10 @@
 
 |SL.NO|                             OBJECTIVES                                 |
 |-----|------------------------------------------------------------------------|
-|1.   |                                                                        |
-|2.   |                                                                        |
-|3.   |                                                                        |
-|4.   |                                                                        |
+|1.   |    Production rate                                                                    |
+|2.   |    Bending accuracy                                                                     |
+|3.   |     Multi-functional                                                                |
+|4.   |       Stability                                                                 |
 
 
 
@@ -122,6 +122,13 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 4} https://youtu.be/LvKDUDjeOuY
 
 5}https://www.google.com/url?sa=t&source=web&rct=j&url=%23&ved=2ahUKEwiF1oX7zpfgAhVMVH0KHSLeCtMQwqsBMAx6BAgLEA8&usg=AOvVaw0VTJzWxrN8ZFOD4xbU2nov
+
+
+Bar bending machine consists of electric motor, coupling, circular plate, worm gear drive, extended shaft.Electric motor transmits power to gear box where speed is decreased and torque is increased,which is used to bend bar with the help of circular plate.Bend at required angle for a bar having diameter 6-16 mm.we also used small electric system for auto reverse and auto forward mechanism which consists of contractor and limit switch,which is re-adjustable because of spring back effect of bar.
+1.It is of low cost as compared to hydraulic and pneumatic machines.
+2.Less skilled and educated worker can also operate the machine.
+3.It consumes less time.
+4.Higher production rate with desired accuracy  
 
 
 
