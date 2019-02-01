@@ -64,7 +64,7 @@
 
 
 
-**Ranking of objectives:**
+**Ranking of objectives::**
 
 |SL.NO|    OBJECTIVES    |
 |-----|------------------|
