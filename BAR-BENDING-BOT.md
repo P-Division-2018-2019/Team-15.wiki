@@ -52,9 +52,9 @@
 
 
 
-PAIR-WISE COMPARISON CHART(PCC):
+**PAIR-WISE COMPARISON CHART(PCC):**
 
-|Objectives|     1       |  2              |  3               |     4          |        
+|**Objectives**|     1       |  2              |  3               |     4          |        
 |----------|-------------|-----------------|------------------|----------------|
 |   1      |             |                 |                  |                |
 |   2      |             |                 |                  |                |
@@ -63,7 +63,7 @@ PAIR-WISE COMPARISON CHART(PCC):
 
 
 
-Ranking of objectives:
+**Ranking of objectives:**
 
 |SL.NO|    OBJECTIVES    |
 |-----|------------------|
@@ -74,13 +74,13 @@ Ranking of objectives:
 
 
 
-PROBLEM DEFINITION VERSION(1.1)
+****PROBLEM DEFINITION VERSION(1.1):****
 
 Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time.
 
 
 
-Constrains Identified:
+**Constrains Identified:**
 
 1. Cost should not exceed Rs.3000/-.
 2. Diameter of the bar should not exceed 6 mm.
@@ -90,13 +90,13 @@ Constrains Identified:
 
 
 
-PROBLEM DEFINITION VERSION(1.2):
+**PROBLEM DEFINITION VERSION(1.2)**:
 
 Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
 
 
 
-Establish functions:
+**Establish functions:**
 
 1. Notification (Buzzer)
 2. Straightening.
@@ -106,7 +106,7 @@ Establish functions:
 
 
 
-PROBLEM DEFINITION VERSION(1.3)
+**PROBLEM DEFINITION VERSION(1.3)**
 
 Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
 
