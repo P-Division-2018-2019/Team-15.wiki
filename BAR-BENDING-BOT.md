@@ -111,6 +111,15 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
 
 
+**FOLLOWING PERTAINING INFORMATION:**
+1} https://youtu.be/u0ZE7ibDaHk
+2} https://youtu.be/0pgcVA6J04U
+3} https://youtu.be/5pCaSOiJ-UM
+4} https://youtu.be/LvKDUDjeOuY
+5}https://www.google.com/url?sa=t&source=web&rct=j&url=%23&ved=2ahUKEwiF1oX7zpfgAhVMVH0KHSLeCtMQwqsBMAx6BAgLEA8&usg=AOvVaw0VTJzWxrN8ZFOD4xbU2nov
+
+
+
           
 
                              
