@@ -15,6 +15,7 @@
 |7.   |How long will the machine take to prepare a certain shape of bars?      |
 |8.   |For how long do you want to run the machine continuously?               |
 |9.   |Should the space be provided to store the bars?                         |
+|10.  |How many bends should be made in a single bar?                          |
 
 
 
@@ -40,7 +41,7 @@
 
 
 
-Client's objectives:
+**Client's objectives:**
 
 |SL.NO|                             OBJECTIVES                                 |
 |-----|------------------------------------------------------------------------|
