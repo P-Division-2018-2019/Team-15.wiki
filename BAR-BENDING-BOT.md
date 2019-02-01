@@ -45,17 +45,16 @@
 
 |SL.NO|                             OBJECTIVES                                 |
 |-----|------------------------------------------------------------------------|
-|1.   |    High Production Rate                                                                   |
-|2.   |    Quick Bending                                                                 |
-|3.   |     Multiple Shapes With different Angles                                                               |
-|4.   |              POrtable                                                          |
-|5.  |               Multiple Bending in a single bar.                                                    |
+|1.   |    High Production Rate                                                |
+|2.   |    Quick Bending                                                       |
+|4.   |    Portable                                                            |
+|5.   |    Multiple Bending in a single bar.                                   |
 
 
 
 **PAIR-WISE COMPARISON CHART(PCC):**
 
-|**Objectives**|     1       |  2              |  3               |     4          |        
+|**Objectives**|     1     |  2              |  3               |     4          |        
 |----------|-------------|-----------------|------------------|----------------|
 |   1      |             |                 |                  |                |
 |   2      |             |                 |                  |                |
