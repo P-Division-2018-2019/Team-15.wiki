@@ -32,12 +32,12 @@
 
 |SL.NO|                               FUNCTIONS                                |
 |-----|------------------------------------------------------------------------|
-|1.   |Automatic stop if found any electric fault(Light indication)          |
-|2.   |Straightening                                                          |
-|3.   |Marking                                                                |
-|4.   |Cutting                                                                |
-|5.   |Bending of a bar                                                       |
-|6.   |Buzzer after completion of a specific task                             |
+|1.   |Automatic stop if found any electric fault(Light indication)            |
+|2.   |Straightening                                                           |
+|3.   |Marking                                                                 |
+|4.   |Cutting                                                                 |
+|5.   |Bending of a bar                                                        |
+|6.   |Buzzer after completion of a specific task                              |
 
 
 
