@@ -45,11 +45,11 @@
 
 |SL.NO|                             OBJECTIVES                                 |
 |-----|------------------------------------------------------------------------|
-|1.   |    Production rate                                                                    |
-|2.   |    Bending accuracy                                                                     |
-|3.   |     Multi-functional                                                                |
-|4.   |       Stability                                                                 |
-|5.  |   Cutting efficiency                                                                 |
+|1.   |    High Production Rate                                                                   |
+|2.   |    Quick Bending                                                                 |
+|3.   |     Multiple Shapes With different Angles                                                               |
+|4.   |                                                                        |
+|5.  |                                                                   |
 
 
 
@@ -103,7 +103,8 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 2. Straightening.
 3. Marking.
 4. Cutting.
-5. Bending of a bar.
+5. Bending 
+6. Dispensing of a bar.
 
 
 
