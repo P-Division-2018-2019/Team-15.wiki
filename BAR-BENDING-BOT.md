@@ -52,6 +52,7 @@
 |5.  |   Cutting efficiency                                                                 |
 
 
+
 **PAIR-WISE COMPARISON CHART(PCC):**
 
 |**Objectives**|     1       |  2              |  3               |     4          |        
