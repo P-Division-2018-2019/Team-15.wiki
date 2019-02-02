@@ -41,7 +41,7 @@
 
 
 
-**Client's objectives:**
+**Client's objectives::**
 
 |SL.NO|                             OBJECTIVES                                 |
 |-----|------------------------------------------------------------------------|
@@ -59,7 +59,7 @@
 |      High Production Rate  |             |                 |                  |                |         | 
 |   Quick Bending      |             |                 |                  |                |          |  
 |       Multiple Bending in a Single Bar |             |                 |                  |                |               |
-|   4      |             |                 |                  |                |              |
+|       |             |                 |                  |                |              |
 
 
 
