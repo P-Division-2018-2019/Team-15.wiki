@@ -49,6 +49,7 @@
 |2.   |    Quick Bending                                                       |
 |4.   |    Portable                                                            |
 |5.   |    Multiple Bending in a single bar.                                   |
+|6.   |    manual dispensing                                                   |
 
 
 
