@@ -68,16 +68,27 @@
 
 |SL.NO|    OBJECTIVES    |
 |-----|------------------|
-|1.   |                  |
-|2.   |                  |
-|3.   |                  |
-|4.   |                  |
+|1.   |     Quick Bending             |
+|2.   |        High Production Rate          |
+|3.   |    Manual   Dispensing            |
+|4.   |       Multiple Bending in a Single Bar          |
 
 
 
 ****PROBLEM DEFINITION VERSION(1.1):****
 
-Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time.
+Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
