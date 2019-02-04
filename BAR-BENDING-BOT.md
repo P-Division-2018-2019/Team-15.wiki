@@ -49,7 +49,7 @@
 |2.   |    Quick Bending                                                       |
 |3.   |    Portable                                                            |
 |4.   |    Multiple Bending in a single bar.                                   |
-|5.   |    manual dispensing                                                   |
+|5.   |    Automatic dispensing                                                   |
 
 
 
@@ -60,7 +60,7 @@
 |High Production Rate |  ***           | 1                |1                  | 0               | 2      | 
 |Quick Bending      |       0      |   ***              |   1               | 1               | 2         |  
 |Multiple Bending in a Single Bar |       0      | 0                |   ***               |   1          |     1          |
-|Manual Dispensing     |  1          |  0               |  0                |       ***         | 1             |
+|Automatic Dispensing     |  1          |  0               |  0                |       ***         | 1             |
 
 
 
@@ -70,27 +70,15 @@
 |-----|------------------|
 |1.   |     Quick Bending             |
 |2.   |        High Production Rate          |
-|3.   |    Manual   Dispensing            |
-|4.   |       Multiple Bending in a Single Bar          |
+|3.   |  Multiple Bending in a Single Bar            |
+|4.   |       Automatic   Dispensing            |
 
 
 
 ****PROBLEM DEFINITION VERSION(1.1):****
 
 Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
-
-
-
-
-
-
-
-
-
-
-
-
-
+It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
 
 **Constrains Identified:**
 
@@ -104,9 +92,9 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 **PROBLEM DEFINITION VERSION(1.2)**::
 
-Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
-
-
+Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
+It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
+Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
 
 **Establish functions::**
 
@@ -121,7 +109,9 @@ Design a bar bending bot which is safe enough to use and consumes minimum power.
 
 **PROBLEM DEFINITION VERSION(1.3)**
 
-Design a bar bending bot which is safe enough to use and consumes minimum power. It should work more efficiently by saving time. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
+Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
+It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
+Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
 
 
 **FOLLOWING PERTAINING INFORMATION:**
