@@ -19,10 +19,10 @@ BLACK BOX
 
 FUNCTIONS OF THIS SYSTEM:
 
-1.
-2.
-3.
-4.
+1.Bending
+2.Notification
+3.Storage
+4.Cutting
 
 GLASS BOX
 
@@ -34,10 +34,10 @@ GLASS BOX
 
 
 
-|SL.NO|Function|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
-|-----|--------|------|------|------|------|------|
-|1.   |        |      |      |      |      |      |
-|2.   |        |      |      |      |      |      |
-|3.   |        |      |      |      |      |      |
-|4.   |        |      |      |      |      |      | 
-|5.   |        |      |      |      |      |      |
+|SL.NO|Function    |Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
+|-----|------------|------|------|------|------|------|
+|1.   |Bending     |      |      |      |      |      |
+|2.   |Notification|      |      |      |      |      |
+|3.   |storage     |      |      |      |      |      |
+|4.   |cutting     |      |      |      |      |      | 
+|5.   |            |      |      |      |      |      |
