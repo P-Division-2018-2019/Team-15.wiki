@@ -9,7 +9,10 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 BLACK BOX
-      
+ 
+Bar -------------> Bent bar
+Setting different angles --------------> Different shapes
+Bttery------------>Heat energy     
 
 
 
@@ -39,5 +42,5 @@ GLASS BOX
 |1.   |Bending     |Bending rod using strong metal|press bending|      |      |      |
 |2.   |Notification|Buzzer|Light indication|       |      |      |
 |3.   |Storage     |Box|Rod stand|      |      |      |
-|4.   |Cutting     |Metal cutter||Heating metal|sawing|      | 
+|4.   |Cutting     |Metal cutter||Heating metal|sawing|Milling| 
 |5.   |            |      |      |      |      |      |
