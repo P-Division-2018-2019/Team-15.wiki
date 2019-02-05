@@ -17,6 +17,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 **FUNCTIONS OF THIS SYSTEM:**
+
 |SL.NO|FUNCTIONS   |
 |-----|------------|
 |1.   |Bending     |
