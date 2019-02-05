@@ -36,8 +36,8 @@ GLASS BOX
 
 |SL.NO|Function    |Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|------------|------|------|------|------|------|
-|1.   |Bending     |      |      |      |      |      |
-|2.   |Notification|      |      |      |      |      |
-|3.   |storage     |      |      |      |      |      |
-|4.   |cutting     |      |      |      |      |      | 
+|1.   |Bending     |Bending rod using strong metal|press bending|      |      |      |
+|2.   |Notification|Buzzer|Light indication|       |      |      |
+|3.   |Storage     |Box|Rod stand|      |      |      |
+|4.   |Cutting     |Metal cutter||Heating metal|sawing|      | 
 |5.   |            |      |      |      |      |      |
