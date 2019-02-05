@@ -17,11 +17,12 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 **FUNCTIONS OF THIS SYSTEM:**
-
-1.Bending
-2.Notification
-3.Storage
-4.Cutting
+|SL.NO|FUNCTIONS   |
+|-----|------------|
+|1.   |Bending     |
+|2.   |Notification|
+|3.   |Storage     |
+|4.   |Cutting     |
 
 **GLASS BOX**
 
