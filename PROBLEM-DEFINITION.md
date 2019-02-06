@@ -4,16 +4,18 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 |SL.NO|INPUTS                   |OUTPUTS         |
 |-----|-------------------------|----------------|
-|1.   |Bars                     |bent bars       |
+|1.   |Straight bar             |bent bars       |
 |2.   |Setting difference angles|Different shapes|
-|3.   |Batteries                |Heat energy     |
+|3.   |Energy                   |Sound           |
+|4.   |Code for bending a bar   |
 
 
 **BLACK BOX**
  
-|Bar -------------> Bent bar|
+|Straight Bar -------------> Bent bar|
 |Setting different angles --------------> Different shapes|
-|Battery------------>Heat energy|     
+|Energy------------>Sound|
+|Code for bending a bar|----------->   
 
 
 **FUNCTIONS OF THIS SYSTEM:**
