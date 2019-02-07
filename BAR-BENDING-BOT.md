@@ -1,10 +1,10 @@
 # BAR BENDING BOT
 1. **Designers**:: Pranav patil, Sai Mahita, Patanjali Chowdary, Soujanya.
 2. **Clients**:: Ashwin sir.
-3. **Users**:: Workers in construction places.
+3. **Users**:: Worker's in construction places.
 
 
-|SL.NO|                                OBJECTIVES                              |
+|SL.NO|                                OBJECTIVES  :                            |
 |-----|------------------------------------------------------------------------|
 |1.   |What should be the operating system of the machine?                     |
 |2.   |By how much angle the bar should be bent?                               |
@@ -19,7 +19,7 @@
 
 
 
-|SL.NO|                                CONSTRAINTS                             |
+|SL.NO|                                CONSTRAINTS :                            |
 |-----|------------------------------------------------------------------------|
 |1.   |What should be the maximum length of the bar to make a certain shape?   |
 |2.   |What should be the maximum diameter of the bar to be bent?              |
@@ -30,7 +30,7 @@
 
 
 
-|SL.NO|                               FUNCTIONS                                |
+|SL.NO|                               FUNCTIONS  :                              |
 |-----|------------------------------------------------------------------------|
 |1.   |Automatic stop if found any mechanical fault(Light indication)            |
 |2.   |Straightening                                                           |
@@ -43,7 +43,7 @@
 
 **Client's objectives::**
 
-|SL.NO|                             OBJECTIVES                                 |
+|SL.NO|                             OBJECTIVES  :                               |
 |-----|------------------------------------------------------------------------|
 |1.   |    High Production Rate                                                |
 |2.   |    Quick Bending                                                       |
