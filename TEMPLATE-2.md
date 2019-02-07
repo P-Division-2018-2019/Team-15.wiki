@@ -37,7 +37,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 
-|SL.NO|Function    |Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
+|SL.NO|Function  :  |Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|------------|------|------|------|------|------|
 |1.   |Bending     |Bending rod using strong metal|press bending|      |      |      |
 |2.   |Notification|Buzzer|Light indication|       |      |      |
