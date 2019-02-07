@@ -48,8 +48,8 @@
 |1.   |    High Production Rate                                                |
 |2.   |    Quick Bending                                                       |
 |3.   |    Portable                                                            |
-|4.   |    Multiple Bending in a single bar.                                   |
-|5.   |    Automatic dispensing                                                   |
+|4.   |    Multiple Bending in a single bar                                  |
+|5.   |    Automatic dispensing                                                  |
 
 
 
