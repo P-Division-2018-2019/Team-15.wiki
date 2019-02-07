@@ -15,12 +15,12 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 |Straight Bar -------------> Bent bar|
 |Setting different angles ---------------> Different shapes|
 |Energy------------>Sound|
-|Code for bending a bar|------------>   
+|Code for bending a bar|------------->   
 
 
-**FUNCTIONS OF THIS SYSTEM:**
+**FUNCTIONS OF THIS SYSTEM::**
 
-|SL.NO|FUNCTIONS   |
+|SL.NO|FUNCTIONS :  |
 |-----|-------------|
 |1.   |Bending     |
 |2.   |Notification|
