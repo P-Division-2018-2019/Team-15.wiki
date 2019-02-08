@@ -7,7 +7,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 |1.   |Straight bar             |bent bars       |
 |2.   |Setting difference angles|Different shapes|
 |3.   |Energy                   |Sound           |
-|4.   |Code for bending a bar   |
+|4.   |Code for bending a bar   | Final Product |
 
 
 **BLACK BOX**
@@ -26,6 +26,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 |2.   |Notification|
 |3.   |Storage     |
 |4.   |Cutting     |
+|5.| Inserting|
 
 **GLASS BOX**
 
@@ -39,7 +40,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 |SL.NO|Function  :  |Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
 |-----|------------|------|------|------|------|------|
-|1.   |Bending     |Bending rod using strong metal|press bending|      |      |      |
+|1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Rotary Bending    |      |
 |2.   |Notification|Buzzer|Light indication|       |      |      |
 |3.   |Storage     |Box|Rod stand|      |      |      |
 |4.   |Cutting     |Metal cutter||Heating metal|sawing|Milling| 
