@@ -46,5 +46,5 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 |3.   |Dispensing and storage|Box |Rod stand|Stacking in rows|Stacking in columns|      
 |4.   |Cutting     |Metal cutter|Heating metal|sawing|Milling| 
 |5.   |Inserting of rod|Manual|Automatic|Semi-Automatic|      |  
-|6.| Dispensing| Sliding| Rolling| Belt drives| Robotic arm|
+|6.   |Dispensing| Sliding| Rolling| Belt drives| Robotic arm|
     
