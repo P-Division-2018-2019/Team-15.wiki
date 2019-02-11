@@ -40,8 +40,8 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 |SL.NO|Function:   |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
-|1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Rotary Bending|      
-|2.   |Notification|Buzzer|Light indication|       |      |      
+|1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Hydraulic Bending|      
+|2.   |Notification|Buzzer|Light indication|  SMS     |      |      
 |3.   |Storage     |Box |Rod stand|   |      |      
 |4.   |Cutting     |Metal cutter||Heating metal|sawing|Milling| 
-|5.   | Inserting of rod|  Manual |Automatic   |      |      |      
+|5.   | Inserting of rod|  Manual |Automatic   |    Semi-Automatic  |      |      
