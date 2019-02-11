@@ -11,7 +11,6 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 **BLACK BOX**
-![](https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897)
 https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
  
 |Straight Bar -------------> Bent bar|
@@ -44,6 +43,6 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 |-----|------------|------|------|------|------|
 |1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Hydraulic Bending|      
 |2.   |Notification|Buzzer|Light indication|  SMS     | Alaram     |      
-|3.   |Storage     |Box |Rod stand| Stacking in rows and columns |      |      
+|3.   |Dispensing and storage|Box |Rod stand| Stacking in rows and columns |      |      
 |4.   |Cutting     |Metal cutter|Heating metal|   sawing         |Milling| 
-|5.   | Inserting of rod|  Manual |Automatic   |    Semi-Automatic  |      |      
+|5.   |Inserting of rod|Manual|Automatic   |    Semi-Automatic  |      |      
