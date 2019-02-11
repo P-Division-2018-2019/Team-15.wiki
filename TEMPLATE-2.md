@@ -43,5 +43,5 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 |1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Hydraulic Bending|      
 |2.   |Notification|Buzzer|Light indication|  SMS     | Alaram     |      
 |3.   |Storage     |Box |Rod stand|  Stacking in rows and columns |      |      
-|4.   |Cutting     |Metal cutter||Heating metal|sawing|Milling| 
+|4.   |Cutting     |Metal cutter||Heating metal|   sawing         |Milling| 
 |5.   | Inserting of rod|  Manual |Automatic   |    Semi-Automatic  |      |      
