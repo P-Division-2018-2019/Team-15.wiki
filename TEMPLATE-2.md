@@ -47,4 +47,5 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 |4.   |Cutting     |Metal cutter|Heating metal|sawing|Milling| 
 |5.   |Inserting of rod|Manual|Automatic|Semi-Automatic|      |  
 |6.   |Dispensing| Sliding| Rolling| Belt drives| Robotic arm|
+
     
