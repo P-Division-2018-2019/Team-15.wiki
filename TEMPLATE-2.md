@@ -41,7 +41,7 @@ https://github.com/P-Division-2018-2019/Team-15/issues/6#issue-409339814
 
 |SL.NO|Function:   |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
-|1.   |Bending     |Bending rod using strong metal|press bending| Roll and Roller Bending|  Hydraulic Bending|      
+|1.   |Bending     |Three point bent |Solid round bar bending| Roll and Roller Bending|  Hydraulic Bending|      
 |2.   |Notification|Buzzer|Light indication|SMS|Alarm |      
 |3.   |Dispensing and storage|Box |Rod stand|Stacking in rows|Stacking in columns|      
 |4.   |Cutting     |Metal cutter|Heating metal|sawing|Milling| 
