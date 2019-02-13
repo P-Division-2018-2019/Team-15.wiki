@@ -37,7 +37,7 @@ https://github.com/P-Division-2018-2019/Team-15/issues/6#issue-409339814
 
 
 
-
+**MORPHOLOGICAL CHART**
 
 |SL.NO|Function:   |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
