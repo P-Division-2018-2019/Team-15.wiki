@@ -43,9 +43,9 @@ https://github.com/P-Division-2018-2019/Team-15/issues/6#issue-409339814
 |-----|------------|------|------|------|------|
 |1.   |Bending     |Three point rod bending |Solid round bar bending| Roll and Roller Bending|  Hydraulic Bending|      
 |2.   |Notification|Buzzer|Light indication|SMS|Alarm |      
-|3.   |Dispensing and storage|Box |Rod stand|Stacking in rows|Stacking in columns|      
-|4.   |Cutting     |Metal cutter|Heating metal|sawing|Milling| 
+|3.   |Storage|Box |Rod stand|Stacking in rows|Stacking in columns|      
+|4.   |Cutting     |Metal cutter|Normal sawing|Circular sawing|| 
 |5.   |Inserting of rod|Manual|Automatic|Semi-Automatic|      |  
-|6.   |Dispensing| Sliding| Rolling| Belt drives| Robotic arm|
+|6.   |Dispensing| Sliding| Rolling Belt|Conveyor belt| Robotic arm|
 
     
