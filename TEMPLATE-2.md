@@ -41,10 +41,10 @@ https://github.com/P-Division-2018-2019/Team-15/issues/6#issue-409339814
 
 |SL.NO|Function:   |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
-|1.   |Bending     |Three point rod bending |Solid round bar bending| Roll and Roller Bending|  Hydraulic Bending|      
-|2.   |Notification|Buzzer|Light indication|SMS|Alarm |      
+|1.   |Bending     |Three point rod bending |Solid round bar bending| Roll and Roller Bending|Hydraulic Bending|      
+|2.   |Notification|Buzzer|Light indication|SMS|Alarm|      
 |3.   |Storage|Box |Rod stand|Stacking in rows|Stacking in columns|      
-|4.   |Cutting     |Metal cutter|Linear sawing|Circular sawing|| 
+|4.   |Cutting     |Metal cutter|Linear sawing|Circular sawing|Attached machine  cutting| 
 |5.   |Inserting of rod|Manual|Automatic|Semi-Automatic|      |  
 |6.   |Dispensing| Sliding| Rolling Belt|Conveyor belt| Robotic arm|
 
