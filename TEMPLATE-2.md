@@ -1,6 +1,6 @@
 **PROBLEM DEFINITION**
 
-Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production. It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens,marks,cut and bend the rod and if found any electric default it displays the light and buzzers after completion of the task.
+Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production. It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically. Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens,marks,cut and bend the rod and if found any mechanical default it displays the light and buzzers after completion of the specified task.
 
 |SL.NO|INPUTS :                  |OUTPUTS :        |
 |-----|-------------------------|------------------|
@@ -21,12 +21,14 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 
 |SL.NO|FUNCTIONS :  |
 |-----|-------------|
-|1.   |Bending      |
-|2.   |Notification |
-|3.   |Storage      |
-|4.   |Cutting      |
-|5.   |Inserting    |
-|6.   |Dispensing   |
+|1.   |Inserting     |
+|2.    |   Cutting| 
+|3.   |   Bending |       
+|4.   |  Notification   |
+|5.   |  Dispensing|
+|6.    |   Storage     |
+
+ 
  
 
 **GLASS BOX**
