@@ -1,3 +1,5 @@
+# **WEIGHTAGE FOR THE STATED OBJECTIVES**
+
 |SL.NO|OBJECTIVES|WEIGHTAGE|
 |----|----------|-----------|
 |1.|High Production Rate|  |
