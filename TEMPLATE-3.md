@@ -17,4 +17,7 @@
 |3.     |Portable                        |           |               |               |               |               |
 |4.     |Multiple Bending in a Single Bar|           |               |               |               |               | 
 |5.     |Automatic Dispensing            |           |               |               |               |               |
+|6.     | + Score | | | | | |
+|7.| - Score | | | | | | 
+|8.|Total | | | | | |
 
