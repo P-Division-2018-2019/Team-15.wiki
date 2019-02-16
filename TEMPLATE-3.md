@@ -27,7 +27,7 @@ JUSTIFICATIONS::
 
  DESIGN IDEA NO : 1
 
-|SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
+|SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
@@ -38,7 +38,7 @@ JUSTIFICATIONS::
 
  DESIGN IDEA NO : 2
 
-|SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
+|SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
@@ -48,7 +48,7 @@ JUSTIFICATIONS::
 
  DESIGN IDEA NO : 3
 
-|SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
+|SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
@@ -58,7 +58,7 @@ JUSTIFICATIONS::
 
  DESIGN IDEA NO : 4
 
-|SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
+|SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
