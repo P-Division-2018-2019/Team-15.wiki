@@ -29,7 +29,7 @@ JUSTIFICATIONS::
 
 |SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
-1.     | High Production Rate           |           |                |            
+|1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
 |3.     |Portable                        |           |               |          
 |4.     |Multiple Bending in a Single Bar|           |               |         
