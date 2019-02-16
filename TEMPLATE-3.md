@@ -28,7 +28,7 @@ JUSTIFICATIONS::
  DESIGN IDEA NO : 1
 
 |SL.NO:|OBJECTIIVES: | SCORE GIVEN: | JUSTIFICATION:  |
-|------|--------------|-------------|---------------- |
+|------|-------------|--------------|-----------------|
 1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
 |3.     |Portable                        |           |               |          
