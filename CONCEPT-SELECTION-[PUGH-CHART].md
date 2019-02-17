@@ -12,14 +12,14 @@
 
 | SL.NO: | OBJECTIVES:                   | WEIGHTAGE: | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 |-------|--------------------------------|-----------|---------------|---------------|---------------|---------------|         
-|1.     | High Production Rate           |    9       |                |              |     Datum        |              |
-|2.     |Quick Bending                   |      7     |               |               |      Datum       |               |
-|3.     | Multiple Bending in a Single Bar| 6 |       |            |               |        Datum        |               |
-|4.     |Portable|    5   |               |               |              Datum   |              | 
-|5.     |Automatic Dispensing   |  3       |           |               |           Datum     |               |               
-|6.     | + Score | | | | | |
-|7.| - Score | | | | | | 
-|8.|Total | | | | | |
+|1.     | High Production Rate           |    9       |       ++    |      +        |     Datum        |     +         |
+|2.     |Quick Bending                   |      7     |     +       |      -         |      Datum      |       +        |
+|3.     | Multiple Bending in a Single Bar| 6 |       |     +      |      0        |        Datum        |   ++          |
+|4.     |Portable                      |    5   |     -          |      --       |              Datum   |          ++    | 
+|5.     |Automatic Dispensing   |  3       |    0       |       +        |           Datum     |         +      |               
+|6.     | + Score| |31 | 12| 0| 41| 
+|7.| - Score| |5 | -17|0 | 0|  
+|8.|Total| |26 |-5 | 0|41 | 
 
 The best concept selected is::
 
