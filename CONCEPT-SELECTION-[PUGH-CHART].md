@@ -14,12 +14,12 @@
 |-------|--------------------------------|-----------|---------------|---------------|---------------|---------------|         
 |1.     | High Production Rate           |    9       |       ++    |      +        |     Datum        |     +         |
 |2.     |Quick Bending                   |      7     |     +       |      +        |      Datum      |       +        |
-|3.     | Multiple Bending in a Single Bar| 6 |    +  |      0        |        Datum        |   ++         |
+|3.     | Multiple Bending in a Single Bar| 6 |    +  |      +        |        Datum        |   ++         |
 |4.     |Portable                      |    5   |     -          |      --       |              Datum   |          ++    | 
 |5.     |Automatic Dispensing   |  3       |    +       |       +        |           Datum     |         +      |               
-|6.     | + Score| |34 | 19| 0| 41| 
+|6.     | + Score| |34 | 25| 0| 41| 
 |7.| - Score| |5 | -10|0 | 0|  
-|8.|Total| |29 |9 | 0|41 | 
+|8.|Total| |29 |15 | 0|41 | 
 
 The best concept selected is:: 3-D WIRE BENDING
 
@@ -40,11 +40,11 @@ JUSTIFICATIONS::
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
-|1.     | High Production Rate           |    9       |                |            
-|2.     |Quick Bending                   |     7      |               |          
-|3.     | Multiple Bending in a Single Bar            |  0         |               |          
-|4.     |Portable|     -10      |               |         
-|5.     |Automatic Dispensing      |3 | |
+|1.     | High Production Rate           |    9       |   Multiple bars are accepted and bent simultaneously  |            
+|2.     |Quick Bending            |     7      |   It has three(3) main shafts which serves the purpose of quick bending |          
+|3.| Multiple Bending in a Single Bar |6 | More number of clock-wise and anti-clockwise rotations are observed           |          
+|4.     |Portable|     -10  |   The Parts used in this device makes it heavier like shafts,cutting material             |         
+|5.     |Automatic Dispensing      |3 | Rolling makes the action of dispensing easier and comfortable |
 
  DESIGN IDEA NO : 3
 
