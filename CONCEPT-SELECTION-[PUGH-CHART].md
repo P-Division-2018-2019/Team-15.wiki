@@ -21,11 +21,11 @@
 |7.| - Score| |5 | -10|0 | 0|  
 |8.|Total| |29 |15 | 0|41 | 
 
-The best concept selected is:: 3-D WIRE BENDING
+The best concept selected is:: **3-D WIRE BENDING**
 
-JUSTIFICATIONS::
+**JUSTIFICATIONS::**
 
- DESIGN IDEA NO : 1
+ DESIGN IDEA NO : 1**[HYDRAULIC BENDING]**
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
@@ -36,7 +36,7 @@ JUSTIFICATIONS::
 |5.     |Automatic Dispensing      | 0|      The action of dispensing comes in action by sliding      |
 
 
- DESIGN IDEA NO : 2
+ DESIGN IDEA NO : 2**[ROLLER BENDING]**
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
@@ -46,7 +46,7 @@ JUSTIFICATIONS::
 |4.     |Portable|     -10  |   The Parts used in this device makes it heavier like shafts,cutting material             |         
 |5.     |Automatic Dispensing      |3 | Rolling makes the action of dispensing easier and comfortable |
 
- DESIGN IDEA NO : 3
+ DESIGN IDEA NO : 3**[ PRESS BENDING]**
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
@@ -56,7 +56,7 @@ JUSTIFICATIONS::
 |4.     |Multiple Bending in a Single Bar|           |               |         
 |5.     |Automatic Dispensing      | | |
 
- DESIGN IDEA NO : 4
+ DESIGN IDEA NO : 4**[3-D WIRE BENDING]**
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
