@@ -32,7 +32,7 @@ The best concept selected is:: **3-D WIRE BENDING**
 |1.     | High Production Rate           |    18 |  It accepts multiple bars and bend them at the same time              |            
 |2.     |Quick Bending           |     7      |   The machine has a high torque and strong main shaft |          
 |3.     |Multiple Bending in a Single Bar|6     |           Two(2) Slacks can be inserted for setting different angles which facilitates multiple bending      |          
-|4.     |Portable|       -5    |  The device is equipped with more apparatus of heavy weight             |         
+|4.     |Portable|       -5    |  The device is equipped with more parts of heavy weight             |         
 |5.     |Automatic Dispensing      | 0|      The action of dispensing comes in action by sliding      |
 
 
@@ -52,19 +52,19 @@ The best concept selected is:: **3-D WIRE BENDING**
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
-|3.     |Portable                        |           |               |          
-|4.     |Multiple Bending in a Single Bar|           |               |         
+|3.     | Multiple Bending in a Single Bar                  |           |               |          
+|4.     |Portable|               |         
 |5.     |Automatic Dispensing      | | |
 
  DESIGN IDEA NO : 4 **[3-D WIRE BENDING]**
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
-|1.     | High Production Rate           |           |                |            
-|2.     |Quick Bending                   |           |               |          
-|3.     |Portable                        |           |               |          
-|4.     |Multiple Bending in a Single Bar|           |               |         
-|5.     |Automatic Dispensing      | | |
+|1.     | High Production Rate   |  9  |    The device is equipped with gears for higher production            |            
+|2.     |Quick Bending   |   7 | The device consists of three(3) stepper motors which makes it to work faster            |          
+|3.  | Multiple Bending in a Single Bar |    12|    The mutual functioning between main shaft,gears and motors           |          
+|4.     |Portable|    10  | The device is equipped with fewer parts of less weight which makes it portable              |         
+|5.     |Automatic Dispensing      | 3| The dispensing either takes place by sliding/rolling or by conveyor belt|
 
 
 
