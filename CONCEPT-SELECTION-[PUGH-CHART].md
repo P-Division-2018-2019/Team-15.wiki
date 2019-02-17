@@ -14,7 +14,7 @@
 |-------|--------------------------------|-----------|---------------|---------------|---------------|---------------|         
 |1.     | High Production Rate           |    9       |       ++    |      +        |     Datum        |     +         |
 |2.     |Quick Bending                   |      7     |     +       |      -         |      Datum      |       +        |
-|3.     | Multiple Bending in a Single Bar| 6 |       |     +      |      0        |        Datum        |   ++          |
+|3.     | Multiple Bending in a Single Bar| 6 |    +   |     +      |      0        |        Datum        |   ++          |
 |4.     |Portable                      |    5   |     -          |      --       |              Datum   |          ++    | 
 |5.     |Automatic Dispensing   |  3       |    0       |       +        |           Datum     |         +      |               
 |6.     | + Score| |31 | 12| 0| 41| 
