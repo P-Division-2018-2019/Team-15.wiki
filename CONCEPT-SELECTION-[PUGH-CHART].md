@@ -30,10 +30,10 @@ JUSTIFICATIONS::
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |    18 |  It accepts multiple bars and bend them at the same time              |            
-|2.     |Quick Bending           |     7      |        |          
-|3.     |Portable                        |      6     |               |          
-|4.     |Multiple Bending in a Single Bar|       -5    |               |         
-|5.     |Automatic Dispensing      | 0|             |
+|2.     |Quick Bending           |     7      |   The machine has a high torque and strong main shaft |          
+|3.     |Multiple Bending in a Single Bar|6     |           Two(2) Slacks can be inserted for setting different angles which facilitates multiple bending      |          
+|4.     |Portable|       -5    |  The device is equipped with more apparatus of heavy weight             |         
+|5.     |Automatic Dispensing      | 0|      The dispensing is of the same type as the press bending(Datum)       |
 
 
  DESIGN IDEA NO : 2
@@ -42,8 +42,8 @@ JUSTIFICATIONS::
 |------|-------------|--------------|-----------------|
 |1.     | High Production Rate           |           |                |            
 |2.     |Quick Bending                   |           |               |          
-|3.     |Portable                        |           |               |          
-|4.     |Multiple Bending in a Single Bar|           |               |         
+|3.     | Multiple Bending in a Single Bar                       |           |               |          
+|4.     |Portable|           |               |         
 |5.     |Automatic Dispensing      | | |
 
  DESIGN IDEA NO : 3
