@@ -6,10 +6,10 @@ SUB-SYSTEMS LIST:
 
 |SL.NO|SUB-SYSTEM NAME |
 |-----|----------------|
-|1.   |                |
+|1.   | Accepting the rod |            
 |2.   |                |
 |3.   |                |
-|4.   |                |
+|4.   |  Dispensing    |
 
 **INTERACTION DETAILS:**
 
