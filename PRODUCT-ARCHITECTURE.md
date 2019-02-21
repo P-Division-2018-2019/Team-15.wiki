@@ -31,26 +31,26 @@ Geometrical dimensions, degrees of freedom, tolerances and constraints that must
 
 |SL.NO|            |SUB-SYSTEM 2|SUB-SYSTEM 3|
 |-----|------------|------------|------------|
-|1.|ENERGY INTERACTION|  |  |   
-|2.|DATA INTERACTION|  |  |  
-|3.|MATERIAL INTERACTION|  |  |  
-|4.|SPATIAL INTERACTION|  |  |  
+|1.|ENERGY INTERACTION| NO |YES  |   
+|2.|DATA INTERACTION| NO |YES  |  
+|3.|MATERIAL INTERACTION| NO |  YES|  
+|4.|SPATIAL INTERACTION| NO | YES |  
 
 **SUB-SYSTEM 2:**
 
 |SL.NO|            |SUB-SYSTEM 1|SUB-SYSTEM 3|
 |-----|------------|------------|------------
-|1.|ENERGY INTERACTION|  |  |    
-|2.|DATA INTERACTION|  |  |  
-|3.|MATERIAL INTERACTION|  |  |  
-|4.|SPATIAL INTERACTION|  |  |  
+|1.|ENERGY INTERACTION| NO | NO |    
+|2.|DATA INTERACTION|  NO| YES |  
+|3.|MATERIAL INTERACTION|NO  | NO |  
+|4.|SPATIAL INTERACTION|  NO| NO |  
 
 **SUB-SYSTEM 3:**
 
 |SL.NO|            |SUB-SYSTEM 1|SUB-SYSTEM 2|
 |-----|------------|------------|------------|
-|1.|ENERGY INTERACTION|  |  |    
-|2.|DATA INTERACTION|  |  |  
-|3.|MATERIAL INTERACTION|  |  |  
-|4.|SPATIAL INTERACTION|  |  |  
+|1.|ENERGY INTERACTION| YES | NO |    
+|2.|DATA INTERACTION|  YES| YES |  
+|3.|MATERIAL INTERACTION| YES |  NO|  
+|4.|SPATIAL INTERACTION|  YES| NO |  
 
