@@ -59,5 +59,5 @@ EXPLAINATION : Data is passed from PC to ARDUINO MEGA 2560 through ARDUINO MEGA 
 |3.|MATERIAL INTERACTION| YES |  NO|  
 |4.|SPATIAL INTERACTION|  YES| NO | 
 
-EXPLAINATION : After the validation of code the action of bending takes place by the means of solid cylindrical rod and spur gears. 
+EXPLAINATION : After the validation of code the action of bending takes place by the means of solid cylindrical rod and spur gears. The initial rod after getting passed from sub-system 1 attains sub-system 3 for undergoing bending.The stepper motor starts functioning and the solid cylindrical rod(undergoing to and fro motion) interacts with the straight rod and bends it accordingly once the code-validation is done successfully.
 
