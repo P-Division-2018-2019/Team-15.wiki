@@ -48,6 +48,8 @@ The 2 stepper motor starts functioning after the 1 stepper motor completes its t
 |3.|MATERIAL INTERACTION|NO  | NO |  
 |4.|SPATIAL INTERACTION|  NO| NO |  
 
+EXPLAINATION : Data is passed from PC to ARDUINO MEGA 2560 through ARDUINO MEGA IDE for bending of rod.
+
 **SUB-SYSTEM 3:**
 
 |SL.NO|            |SUB-SYSTEM 1|SUB-SYSTEM 2|
@@ -55,5 +57,7 @@ The 2 stepper motor starts functioning after the 1 stepper motor completes its t
 |1.|ENERGY INTERACTION| YES | NO |    
 |2.|DATA INTERACTION|  NO| YES |  
 |3.|MATERIAL INTERACTION| YES |  NO|  
-|4.|SPATIAL INTERACTION|  YES| NO |  
+|4.|SPATIAL INTERACTION|  YES| NO | 
+
+EXPLAINATION : After the validation of code the action of bending takes place by the means of solid cylindrical rod and spur gears. 
 
