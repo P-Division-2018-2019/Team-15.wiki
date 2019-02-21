@@ -48,4 +48,6 @@ https://github.com/P-Division-2018-2019/Team-15/issues/7#issue-409693807
 |3.   |Bending     |Three point rod bending |Solid round bar bending| Roll and Roller Bending|Hydraulic Bending| 
 |4.   |Notification|Buzzer|Light indication| SMS |Alarm|          
 |5.   |Dispensing| Sliding| Rolling Belt|Conveyor belt| Robotic arm|
- |6.   |Storage     |Box |Rod stand|Stacking in rows|Stacking in columns|       
+ |6.   |Storage     |Box |Rod stand|Stacking in rows|Stacking in columns|    
+
+![](https://user-images.githubusercontent.com/46952999/53157431-8238f880-35e7-11e9-92fa-f98ff21f4ae4.jpg)   
