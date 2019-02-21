@@ -1,7 +1,8 @@
 **# GLASS BOX ::**
+
 |SL.NO|USER ACTIOONS |SYSTEM BEHAVIOUR |
 |-----|--------------|----------------|
-|1.|
+|1.| 
 
 
 
@@ -55,11 +56,3 @@ Geometrical dimensions, degrees of freedom, tolerances and constraints that must
 |3.|MATERIAL INTERACTION|  |  |  |
 |4.|SPATIAL INTERACTION|  |  |  |
 
-**SUB-SYSTEM 4:**
-
-|SL.NO|            |SUB-SYSTEM 1|SUB-SYSTEM 2|SUB-SYSTEM 3|
-|-----|------------|------------|------------|------------|
-|1.|ENERGY INTERACTION|  |  |  |  
-|2.|DATA INTERACTION|  |  |  |
-|3.|MATERIAL INTERACTION|  |  |  |
-|4.|SPATIAL INTERACTION|  |  |  |
