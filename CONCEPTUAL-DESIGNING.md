@@ -61,3 +61,5 @@ https://github.com/P-Division-2018-2019/Team-15/issues/7#issue-409693807
 **DESIGN 3(ROLLER BENDING):**
 
 ![](https://user-images.githubusercontent.com/46952999/53157929-89143b00-35e8-11e9-9be1-02d1fda66490.jpg)
+
+![](https://user-images.githubusercontent.com/46952999/53159558-1c02a480-35ec-11e9-803a-5617b0b0c546.png)
