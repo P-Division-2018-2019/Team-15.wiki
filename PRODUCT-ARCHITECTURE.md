@@ -32,9 +32,12 @@ Geometrical dimensions, degrees of freedom, tolerances and constraints that must
 |SL.NO|            |SUB-SYSTEM 2|SUB-SYSTEM 3|
 |-----|------------|------------|------------|
 |1.|ENERGY INTERACTION| NO |YES  |   
-|2.|DATA INTERACTION| NO |YES  |  
+|2.|DATA INTERACTION| NO |NO  |  
 |3.|MATERIAL INTERACTION| NO |  YES|  
 |4.|SPATIAL INTERACTION| NO | YES |  
+
+EXPLANATION:
+The 2 stepper motor starts functioning after the 1 stepper motor completes its task.The initial straight rod is passed from sub-system 1 to sub-system 3 for the purpose of bending.The cylindrical rod which pops up and down helps in bending of rod.
 
 **SUB-SYSTEM 2:**
 
@@ -50,7 +53,7 @@ Geometrical dimensions, degrees of freedom, tolerances and constraints that must
 |SL.NO|            |SUB-SYSTEM 1|SUB-SYSTEM 2|
 |-----|------------|------------|------------|
 |1.|ENERGY INTERACTION| YES | NO |    
-|2.|DATA INTERACTION|  YES| YES |  
+|2.|DATA INTERACTION|  NO| YES |  
 |3.|MATERIAL INTERACTION| YES |  NO|  
 |4.|SPATIAL INTERACTION|  YES| NO |  
 
