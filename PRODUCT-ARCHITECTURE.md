@@ -37,7 +37,7 @@ Geometrical dimensions, degrees of freedom, tolerances and constraints that must
 |4.|SPATIAL INTERACTION| NO | YES |  
 
 EXPLANATION:
-The 2 stepper motor starts functioning after the 1 stepper motor completes its task.The initial straight rod is passed from sub-system 1 to sub-system 3 for the purpose of bending.The cylindrical rod which pops up and down helps in bending of rod.
+The 2nd stepper motor starts functioning after the 1st stepper motor completes its task.The initial straight rod is passed from sub-system 1 to sub-system 3 for the purpose of bending.The cylindrical rod which pops up and down helps in bending of rod.
 
 **SUB-SYSTEM 2:**
 
