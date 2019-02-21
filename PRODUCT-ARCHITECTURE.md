@@ -1,4 +1,7 @@
 **# GLASS BOX ::**
+|SL.NO|USER ACTIOONS |SYSTEM BEHAVIOUR |
+|-----|--------------|----------------|
+|1.|
 
 
 
