@@ -8,9 +8,9 @@ SUB-SYSTEMS LIST:
 
 |SL.NO|SUB-SYSTEM NAME |
 |-----|----------------|
-|1.   | Accepting the rod |            
-|2.   |                |
-|3.   |                |
+|1.   | INITIALISATION |            
+|2.   |         DATA AUTHENTICATION       |
+|3.   |         PROCESSING       |
 
 ![](https://user-images.githubusercontent.com/46949869/53487577-ea894d80-3ab1-11e9-9910-5214c4aadc88.png)
 
