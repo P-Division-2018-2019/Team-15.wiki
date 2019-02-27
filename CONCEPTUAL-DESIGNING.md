@@ -11,6 +11,7 @@ Design a bar bending bot Which is capable of bending bars in less time(Quick Ben
 
 
 **BLACK BOX**
+![](https://user-images.githubusercontent.com/46952999/53480496-5adba300-3aa1-11e9-80db-f944a54102b3.png)
 
 https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
  
