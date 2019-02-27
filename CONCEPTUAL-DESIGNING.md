@@ -36,10 +36,6 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 ![](https://user-images.githubusercontent.com/46952999/53480197-b194ad00-3aa0-11e9-9441-4cb841f01161.png)
 
 
-https://github.com/P-Division-2018-2019/Team-15/issues/7#issue-409693807
-
-
-
 **MORPHOLOGICAL CHART**
 
 |SL.NO|Function:   |Mean 1|Mean 2|Mean 3|Mean 4|
