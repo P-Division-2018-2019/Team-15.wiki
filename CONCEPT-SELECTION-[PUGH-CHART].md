@@ -46,7 +46,7 @@ The best concept selected is:: **3-D WIRE BENDING**
 |4.     |Portable|     -10  |   The Parts used in this device makes it heavier like shafts,cutting material             |         
 |5.     |Automatic Dispensing      |3 | Rolling makes the action of dispensing easier and comfortable |
 
- DESIGN IDEA NO : 3 **[ PRESS BENDING]**
+ DESIGN IDEA NO : 3 **[ PRESS BENDING]** [DATUM]
 
 |SL.NO:|OBJECTIVES: | SCORE GIVEN: | JUSTIFICATION:  |
 |------|-------------|--------------|-----------------|
