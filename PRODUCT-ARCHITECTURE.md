@@ -12,6 +12,8 @@ SUB-SYSTEMS LIST:
 |2.   |         DATA AUTHENTICATION       |
 |3.   |         PROCESSING       |
 
+**COMPONENTS HIERARCHY :**
+
 ![](https://user-images.githubusercontent.com/46949869/53487577-ea894d80-3ab1-11e9-9910-5214c4aadc88.png)
 
 **INTERACTION DETAILS:**
