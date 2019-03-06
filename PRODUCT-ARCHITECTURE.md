@@ -62,5 +62,7 @@ EXPLAINATION : Data is passed from PC to ARDUINO MEGA 2560 through ARDUINO MEGA 
 
 EXPLAINATION : After the validation of code the action of bending takes place by the means of solid cylindrical rod and spur gears. The initial rod after getting passed from sub-system 1 attains sub-system 3 for undergoing bending.The stepper motor starts functioning and the solid cylindrical rod(undergoing to and fro motion) interacts with the straight rod and bends it accordingly once the code-validation is done successfully.
 
+**FUNCTIONAL TREE V/S COMPONENTS HIERARCHY**
+
 ![](https://user-images.githubusercontent.com/46952999/53825912-6d704380-3f9d-11e9-8459-34c066a4144f.png)
 
