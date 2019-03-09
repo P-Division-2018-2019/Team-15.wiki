@@ -68,3 +68,5 @@ EXPLAINATION : After the validation of code the action of bending takes place by
 
 ![](https://user-images.githubusercontent.com/46952999/53825912-6d704380-3f9d-11e9-8459-34c066a4144f.png)
 
+![](https://user-images.githubusercontent.com/46952999/54071305-c6d3bd80-4290-11e9-9a89-92ef9c4c5290.png)
+
