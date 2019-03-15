@@ -10,6 +10,6 @@
 
 ![](https://user-images.githubusercontent.com/46949869/54429177-caaa8880-4745-11e9-8a30-17094b13d17d.png)
 
-**BOM**
+**BILL OF MATERIALS**
 
 ![](https://user-images.githubusercontent.com/46949869/54429486-af8c4880-4746-11e9-96b5-99f76ed52544.png)
