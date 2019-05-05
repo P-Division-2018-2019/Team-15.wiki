@@ -2,3 +2,6 @@ SUB-SYSTEM NAME : BAR-BENDING
 
 FABRICATION PLAN : 
 
+CIRCUIT DIAGRAM:
+
+![](https://user-images.githubusercontent.com/46952999/57190093-4352e780-6f34-11e9-92b8-e88ce510a3a2.png)
