@@ -9,3 +9,5 @@ This bot should be capable enough of producing the required dimensions for it sh
 
 **FUTURE SCOPE OF THE PROJECT:**
 
+This mechanism of bending leaves a big impact on manufacturing industries for using it in various ways like for producing the various shapes with bars used for designing,planning,shaping,construction and many other activities which requires stronger and harder core material in building it.
+
