@@ -23,11 +23,10 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 |SL.NO:|FUNCTIONS :  |
 |-----|-------------|
 |1.   |Inserting     |
-|2.    |   Cutting| 
+|2.|Feeding| 
 |3.   |   Bending |       
 |4.   |  Notification   |
-|5.   |  Dispensing|
-|6.    |   Storage     |
+|5.|Cutting|
 
 
  
@@ -45,9 +44,7 @@ https://github.com/P-Division-2018-2019/Team-15/issues/5#issue-408715897
 |2.   |Cutting     |Metal cutter|Linear sawing|Circular sawing|Attached machine  cutting| 
 |3.   |Bending     |Three point rod bending |Solid round bar bending| Roll and Roller Bending|Hydraulic Bending| 
 |4.   |Notification|Buzzer|Light indication| SMS |Alarm|          
-|5.   |Dispensing| Sliding| Rolling Belt|Conveyor belt| Robotic arm|
- |6.   |Storage     |Box |Rod stand|Stacking in rows|Stacking in columns|   
- 
+
 **DESIGN 1(HYDRAULIC BENDING):**
 
 ![](https://user-images.githubusercontent.com/46952999/53157431-8238f880-35e7-11e9-92fa-f98ff21f4ae4.jpg)
