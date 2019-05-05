@@ -17,6 +17,8 @@ BILL OF MATERIALS:
 |5.    |||||||
 
 **FLOW CHART:**
+
+![](https://user-images.githubusercontent.com/46952999/57191693-ef50fe80-6f45-11e9-82cb-7422f8189e20.png)
   
 **3D MODELLING:**
 
