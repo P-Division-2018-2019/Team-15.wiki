@@ -52,11 +52,11 @@
 
 **PAIR-WISE COMPARISON CHART(PCC):**
 
-|**Objectives**|High Production Rate|Quick Bending|Multiple Bending in a Single Bar|Manual Dispensing|  Total  |      
+|**Objectives**|High Production Rate|Quick Bending|Multiple Bending in a Single Bar|  Total  |      
 |----------|-------------|-----------------|------------------|----------------|-----------|
-|High Production Rate |  ***           | 1                |1                  | 0               | 2      | 
-|Quick Bending      |       0      |   ***              |   1               | 1               | 2         |  
-|Multiple Bending in a Single Bar |       0      | 0                |   ***               |   1          |     1          |
+|High Production Rate |  ***           | 1                |1                  |               2      | 
+|Quick Bending      |       0      |   ***              |   1               |                2         |  
+|Multiple Bending in a Single Bar |       0      | 0                |               1          |     1          |
 
 
 
