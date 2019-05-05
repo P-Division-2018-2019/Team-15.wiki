@@ -65,9 +65,10 @@
 
 |SL.NO|    OBJECTIVES    |
 |-----|------------------|
-|1.   |     Quick Bending             |
-|2.   |        High Production Rate          |
+|1.   |    High Production Rate             |
+|2.   |        Quick Bending           |
 |3.   |  Multiple Bending in a Single Bar            |
+|4.|Portable|
 
 
 
