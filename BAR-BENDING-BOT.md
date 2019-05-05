@@ -56,7 +56,7 @@
 |----------|-------------|-----------------|------------------|-----------|
 |High Production Rate |  ***           | 1                |1                  |               2      | 
 |Quick Bending      |       0      |   ***              |   1               |                2         |  
-|Multiple Bending in a Single Bar |       0      | 0                |               1          |     1          |
+|Multiple Bending in a Single Bar |       0      | 0                |               ***          |     0      |
 
 
 
