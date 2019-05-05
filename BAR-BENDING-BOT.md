@@ -32,12 +32,10 @@
 
 |SL.NO|                               FUNCTIONS  :                              |
 |-----|------------------------------------------------------------------------|
-|1.   |Automatic stop if found any mechanical fault(Light indication)            |
-|2.   |Straightening                                                           |
-|3.   |Marking                                                                 |
-|4.   |Cutting                                                                 |
-|5.   |Bending of a bar                                                        |
-|6.   |Buzzer after completion of a specific task                              |
+|1.   |    Feeding 
+|2.| Straightening|                                                         |
+|3.   |Bending of a bar  |
+|4.   |    Notification after completion of a specific task      |                                              |
 
 
 
@@ -48,8 +46,7 @@
 |1.   |    High Production Rate                                                |
 |2.   |    Quick Bending                                                       |
 |3.   |    Portable                                                            |
-|4.   |    Multiple Bending in a single bar                                  |
-|5.   |    Automatic dispensing                                                  |
+|4.   |    Multiple Bending in a single bar                               |                                                
 
 
 
@@ -60,7 +57,7 @@
 |High Production Rate |  ***           | 1                |1                  | 0               | 2      | 
 |Quick Bending      |       0      |   ***              |   1               | 1               | 2         |  
 |Multiple Bending in a Single Bar |       0      | 0                |   ***               |   1          |     1          |
-|Automatic Dispensing     |  1          |  0               |  0                |       ***         | 1             |
+
 
 
 
@@ -71,7 +68,7 @@
 |1.   |     Quick Bending             |
 |2.   |        High Production Rate          |
 |3.   |  Multiple Bending in a Single Bar            |
-|4.   |       Automatic   Dispensing            |
+
 
 
 
@@ -98,12 +95,10 @@ Cost of the machine should not exceed Rs.3000/- and weight of the machine should
 
 **Establish functions::**
 
-1. Notification (Buzzer)
+1. Feeding
 2. Straightening
-3. Marking
-4. Cutting
-5. Bending 
-6. Dispensing of a complete bar.
+3. Bending 
+4. Notification (Buzzer)
 
 
 
