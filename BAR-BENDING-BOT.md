@@ -23,7 +23,7 @@
 |-----|------------------------------------------------------------------------|
 |1.   |What should be the maximum length of the bar to make a certain shape?   |
 |2.   |What should be the maximum diameter of the bar to be bent?              |
-|3.   |Upto what angle the bar should be bent?                                 |
+|3.   |Till what angle the bar should be bent?                                 |
 |4.   |What should be maximum bending speed of the machine?                    |
 |5.   |What should be the maximum cost of the bending machine?                 |
 |6.   |What should be the maximum weight of the machine?                       |
@@ -74,14 +74,14 @@
 
 ****PROBLEM DEFINITION VERSION(1.1):****
 
-Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
-It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
+Design a bar bending bot Which is capable of feeding,straightening and bending bars in less time(Quick Bending) contributing to high Production.It should be able to bend the single bar for a multiple times and it should notify the user about subsequent feeding and bending.
+
 
 **Constrains Identified:**
 
 1. Cost should not exceed Rs.3000/-.
-2. Diameter of the bar should not exceed 6 mm.
-3. Length of the bar should not exceed 5 feet.
+2. Diameter of the bar should not exceed 3 mm.
+3. Length of the bar should not exceed 2 feet.
 4. Weight of the machine should not exceed 7 kg.
 5. Angle to be bent must be less than 120 degrees.
 
@@ -89,9 +89,8 @@ It should be able to bend the single bar for a multiple times and it should disp
 
 **PROBLEM DEFINITION VERSION(1.2)**::
 
-Design a bar bending bot Which is capable of bending bars in less time(Quick Bending) contributing to high Production.
-It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
-Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees.
+Design a bar bending bot Which is capable of feeding,straightening and bending bars in less time(Quick Bending) contributing to high Production.It should be able to bend the single bar for a multiple times and it should notify the user about subsequent feeding and bending.Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 3 mm and 2 feet respectively and the angle to be bent should not exceed 120 degrees.
+
 
 **Establish functions::**
 
@@ -103,11 +102,7 @@ Cost of the machine should not exceed Rs.3000/- and weight of the machine should
 
 
 **PROBLEM DEFINITION VERSION(1.3)**
-
-Design a bar bending bot which is capable of bending bars in less time(Quick Bending) contributing to high Production.
-It should be able to bend the single bar for a multiple times and it should dispense the bent bars automatically.
-Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 6 mm and 5 feet respectively and the angle to be bent should not exceed 120 degrees. The machine straightens, marks, cut and bend the rod and if found any mechanical default it displays the light and buzzers after completion of the task.
-
+ Design a bar bending bot Which is capable of feeding,straightening and bending bars in less time(Quick Bending) contributing to high Production.It should be able to bend the single bar for a multiple times and it should notify the user about subsequent feeding and bending.Cost of the machine should not exceed Rs.3000/- and weight of the machine should not exceed 7 kg. Diameter and length of the bar should not exceed 3 mm and 2 feet respectively and the angle to be bent should not exceed 120 degrees.The machine is capable of feeding,straightening and bending the rods and notifies the user after feeding and subsequent bending.
 
 **FOLLOWING PERTAINING INFORMATION:**
 
