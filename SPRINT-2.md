@@ -18,6 +18,8 @@ BILL OF MATERIALS:
 
 **FLOW CHART:**
 
+![](https://user-images.githubusercontent.com/46952999/57191639-7487e380-6f45-11e9-8cd3-03b589ba7333.png)
+
 **3D MODELLING:**
 
 **BUILDING PHASE:**
