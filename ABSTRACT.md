@@ -5,9 +5,9 @@
 **OVERVIEW OF THE SOLUTION** : 
 
 The machine to be capable of automatic feeding and bending the rods in less duration of time which contributes to higher production rate and reduces human effort,thereby bending the supplied rods into required shapes with required angles.
-This bot should be capable enough of producing the required dimensions for it should be used in construction and manufacturing purposes.
+This bot should be capable enough of producing the required dimensions as it should be used in construction and manufacturing purposes.
 
 **FUTURE SCOPE OF THE PROJECT:**
 
-This mechanism of bending leaves a big impact on manufacturing industries for using it in various ways like for producing the various shapes with bars used for designing,planning,shaping,construction and many other activities which requires stronger and harder core material in building it.
+This mechanism of bending leaves a big impact on manufacturing industries as it can be used in various ways like for producing various shapes with bars used for designing,planning,shaping,construction and many other activities which require strong and hard core material in building it.
 
