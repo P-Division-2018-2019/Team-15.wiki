@@ -13,6 +13,7 @@ BILL OF MATERIALS:
 |1.    |Chassis(Feeding Part)|Foam Sheet|55*30 cm|1|we have made a rectangular part of foam sheet as a base for feeding mechanism by fixing 2(two)rollers with the help of 2(two) DC motors of 30 rpm|
 |2.    |DC motors|-|2 units of 30rpm|2|Made a hole of required dimensions and inserted them rigidly in the marked space|
 |3.    |Nuts and Bolts|Stainless Steel|M6|3|To suitably join the Bending and Feeding parts together|
+|4.    |Stands|Foam Sheet|9*5 cm|4|For the purpose of holding it we made stands that looks similar like cuboid|
 
 **FLOW CHART:**
 
