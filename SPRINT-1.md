@@ -10,7 +10,7 @@ BILL OF MATERIALS:
 
 |SL NO.| PARTS NAME| MATERIAL USED | DESCRIPTION ABOUT PART | QUANTITY | FABRICATION |
 |------|-----------|---------------|------------------------|----------|-------------|
-|1.    |||||||
+|1.    |Chassis|Foam sheet|30*30 cm|1|we cut the foam sheet into required dimensions making it suitable to hold the stepper motor and bend the rod|
 |2.    |||||||
 |3.    |||||||
 |4.    |||||||
