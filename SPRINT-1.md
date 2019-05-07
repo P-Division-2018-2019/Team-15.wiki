@@ -25,4 +25,7 @@ BILL OF MATERIALS:
 
 **TESTING PHASE:**
 
-We check the working of steeper by uploading the servo program in arduino.
+We check the working of steeper by uploading the stepper program in arduino.
+
+**CODE:**
+
