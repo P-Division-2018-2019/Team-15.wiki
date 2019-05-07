@@ -10,9 +10,9 @@ BILL OF MATERIALS:
 
 |SL NO.| PARTS NAME| MATERIAL USED | DESCRIPTION ABOUT PART | QUANTITY | FABRICATION |
 |------|-----------|---------------|------------------------|----------|-------------|
-|1.    |Chassis|Foam sheet|30*30 cm|1|we cut the foam sheet into required dimensions making it suitable to hold the stepper motor and bend the rod|
-|2.    |||||||
-|3.    |||||||
+|1.    |Chassis(bending part)|Foam sheet|30*30 cm|1|we cut the foam sheet into required dimensions making it suitable to hold the stepper motor and bend the rod|
+|2.    |Nuts and Bolts|Stainless Steel|M6|5|We have taken these nuts and bolts to join the two parts i.e feeding part and the bending part together|
+|3.    |Stepper Motor|-|5KG torque Stepper Motor|1|we have made a hole of required dimensions and inserted it using nuts to hold it firmly|
 |4.    |||||||
 |5.    |||||||
 
