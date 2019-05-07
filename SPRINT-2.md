@@ -10,8 +10,8 @@ BILL OF MATERIALS:
 
 |SL NO.| PARTS NAME| MATERIAL USED | DESCRIPTION ABOUT PART | QUANTITY | FABRICATION |
 |------|-----------|---------------|------------------------|----------|-------------|
-|1.    |||||||
-|2.    |||||||
+|1.    |Chassis(Feeding Part)|Foam Sheet|55*30 cm|1|we have made a rectangular part of foam sheet as a base for feeding mechanism by fixing 2(two)rollers with the help of 2(two) DC motors of 30 rpm|
+|2.    |DC motors|-|2 units of 30rpm|2|Made a hole of required dimensions and inserted them rigidly in the marked space|
 |3.    |||||||
 |4.    |||||||
 |5.    |||||||
